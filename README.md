@@ -1,26 +1,17 @@
 <p align="center">
     <br>
-    <h1 align="center"> 🥶VILIO🥶 </h1> 
+    <h1 align="center"> Vilio </h1> 
     <br>
 <p>
-<p align="center">
-    <a href="https://circleci.com/gh/huggingface/transformers">
-        <img alt="Build" src="https://img.shields.io/circleci/build/github/huggingface/transformers/master">
-    </a>
-    <a href="https://github.com/huggingface/transformers/releases">
-        <img alt="GitHub release" src="https://img.shields.io/github/release/huggingface/transformers.svg">
-    </a>
-    <a href="https://huggingface.co/transformers/index.html">
-        <img alt="Transformers Documentation" src="https://img.shields.io/website/http/huggingface.co/transformers/index.html.svg?down_color=red&down_message=offline&up_message=online">
-    </a>
-    <a href="https://github.com/huggingface/transformers/blob/master/CODE_OF_CONDUCT.md">
-        <img alt="Contributor Covenant" src="https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg">
-    </a>
-</p>
 
 <h3 align="center">
-<p> State-of-the-art Visio-Linguistic Models 🥶
+<p> State-of-the-art Visio-Linguistic Models
 </h3>
+
+
+- Meta Blog: https://ai.meta.com/blog/hateful-memes-challenge-winners/
+- Paper: https://arxiv.org/abs/2012.07788
+
 
 ## Updates
 
