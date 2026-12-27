@@ -1,17 +1,11 @@
 <p align="center">
     <br>
-    <h1 align="center"> Vilio </h1> 
+    <h1 align="center">Vilio: State-of-the-art Visio-Linguistic Models</h1> 
     <br>
 <p>
 
-<h3 align="center">
-<p> State-of-the-art Visio-Linguistic Models
-</h3>
-
-
 - Meta Blog: https://ai.meta.com/blog/hateful-memes-challenge-winners/
 - Paper: https://arxiv.org/abs/2012.07788
-
 
 ## Updates
 
